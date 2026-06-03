@@ -1,0 +1,30 @@
+name: rick_and_morty_app
+description: "Aplikacja mobilna przeglądająca postacie z uniwersum Rick and Morty."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Zapytania HTTP do REST API
+  http: ^1.2.1
+
+  # Lokalna baza danych (tryb offline)
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # Cache obrazków pobieranych z sieci
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
